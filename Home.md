@@ -1,6 +1,6 @@
-Welcome to the DopeSnow wiki!
+Welcome to the Sick Snow wiki!
 
-# Dope Snow Proposal
+# Sick Snow Proposal
 
 * [FEATURE LIST](https://github.com/Shuhei-Shibahara/DopeSnow/wiki/Feature-List)
 * [SCHEMA](https://github.com/Shuhei-Shibahara/DopeSnow/wiki/Schema)
