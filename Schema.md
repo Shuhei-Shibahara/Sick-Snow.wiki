@@ -12,3 +12,19 @@
 * has_one `shopping session`
 * has_many `reviews`
 * has_many `favorites`
+
+# `cart_items`
+
+| Column Name | data type | details                        |
+|:-----------:|:---------:|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `user_id`     | bigint    | not null, foreign key, indexed |
+| `product_id`  | bigint    | not null, foreign key, indexed |
+| `quantity`    | int       | not null                       |
+| `created_at`  | timestamp | not null                       |
+| `modified_at` | timestamp | not null                       |
+
+* foreign key `user_id`
+* foreign key `product_id`
+* belongs_to `user`
+* belongs_to `product`
