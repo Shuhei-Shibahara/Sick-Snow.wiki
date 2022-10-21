@@ -2,7 +2,7 @@ Welcome to the DopeSnow wiki!
 
 # Dope Snow Proposal
 
-* [FEATURE LIST](https://github.com/Shuhei-Shibahara/DopeSnow/wiki/MVP-List)
+* [FEATURE LIST](https://github.com/Shuhei-Shibahara/DopeSnow/wiki/Feature-List)
 * [SCHEMA](https://github.com/Shuhei-Shibahara/DopeSnow/wiki/Schema)
 * [SAMPLE STATE](https://github.com/Shuhei-Shibahara/DopeSnow/wiki/Sample-State)
 * [FRONTEND ROUTES AND COMPONENTS](https://github.com/Shuhei-Shibahara/DopeSnow/wiki/Frontend-Routes-and-Components)
