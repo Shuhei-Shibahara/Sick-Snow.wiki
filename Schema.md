@@ -22,8 +22,9 @@
 | price       |  decimal  | not null              |
 | desc        | text      |                       |
 
-* has_many carts
-* has_many reviews
+* has_many `carts`
+* has_many `reviews`
+* has_many `favorites`
 
 # `cart_items`
 
@@ -49,8 +50,20 @@
 | `product_id`  | bigint    | not null, foreign key, indexed |
 | `rating`      | integer   | not null                       |
 
-* foreign key user_id
-* foreign key product_id
-* belongs_to user
-* belongs_to product
+* foreign key `user_id`
+* foreign key `product_id`
+* belongs_to `user`
+* belongs_to `product`
 
+# `favorites`
+
+| Column Name | data type | details                        |
+|:-----------:|:---------:|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `user_id`     | bigint    | not null, foreign key, indexed |
+| `product_id`  | bigint    | not null, foreign key, indexed |
+
+* foreign key `user_id`
+* foreign key `product_id`
+* belongs_to `user`
+* belongs_to `product`
