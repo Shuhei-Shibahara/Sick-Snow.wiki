@@ -1,5 +1,5 @@
 # Feature List
-SweetSnow, a dope snow clone, is a snow gear e-commerce website customers to purchase and order online!
+Sick Snow, a dope snow clone, is a snow gear e-commerce website customers to purchase and order online!
 
 **1.Hosting on Heroku (10/28/2022)**
 
