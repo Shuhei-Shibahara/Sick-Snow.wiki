@@ -20,7 +20,7 @@
 | id          | bigint    | not null, primary key |
 | name        | string    | not null              |
 | price       |  decimal  | not null              |
-| desc        | text      |                       |
+| desc        | text      | not nul               |
 
 * has_many `carts`
 * has_many `reviews`
