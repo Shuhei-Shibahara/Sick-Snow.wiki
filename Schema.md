@@ -17,10 +17,10 @@
 
 | Column Name | data type | details               |
 |:-----------:|:---------:|-----------------------|
-| id          | bigint    | not null, primary key |
-| name        | string    | not null              |
-| price       |  decimal  | not null              |
-| description | text      | not nul               |
+| `id`          | bigint    | not null, primary key |
+| `name`        | string    | not null              |
+| `price`       |  decimal  | not null              |
+| `description` | text      | not nul               |
 
 * has_many `carts`
 * has_many `reviews`
