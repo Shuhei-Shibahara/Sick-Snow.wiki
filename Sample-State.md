@@ -78,6 +78,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    reviews: ["The ratings cannot be blank"]
   },
   session: { currentUserId: 1 }
 }
