@@ -9,10 +9,12 @@
       1: {
         id: 1,
         email: "wipeout@mail.com",
+        name: "Shuhei Shibahara
       },
       2: {
         id: 2,
         username: "pipped@mail,com",
+        name: "Sick Snow"
       }
     },
 
@@ -36,12 +38,14 @@
            id: 1, 
            userId: 1,
            productId: 2,
-           quantity: 4,
+           price: 80,
+           quantity: 2,
         },
         2: {
            id: 2, 
            userId: 1,
            productId: 16,
+           price: 35
            quantity: 2,
         }
     }
