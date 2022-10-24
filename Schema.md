@@ -1,9 +1,10 @@
 # `users`
 > 
 |   Column Name   | data type | details                   |
-|:---------------:|:---------:|---------------------------|
+|:-----------------:|:---------:|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `email`           | string    | not null, indexed, unique |
+| `name`            | string    | not null, indexed         |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 
@@ -33,6 +34,7 @@
 | `id`          | bigint    | not null, primary key          |
 | `user_id`     | bigint    | not null, foreign key, indexed |
 | `product_id`  | bigint    | not null, foreign key, indexed |
+| `price`       |  decimal  | not null                       |
 | `quantity`    | int       | not null                       |
 
 * foreign key `user_id`
