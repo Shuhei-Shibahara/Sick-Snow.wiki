@@ -33,7 +33,7 @@
       },
     },
 
-    cart_items: {
+    cartItems: {
         1: {
            id: 1, 
            userId: 1,
@@ -45,7 +45,7 @@
            id: 2, 
            userId: 1,
            productId: 16,
-           price: 35
+           price: 35,
            quantity: 2,
         }
     }
@@ -60,7 +60,7 @@
         },
         2: {
            id: 2, 
-           body: "Size was a little bigger than expected"
+           body: "Size was a little bigger than expected",
            userId: 14,
            productId: 7,
            rating: 4,
