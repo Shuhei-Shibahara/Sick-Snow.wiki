@@ -19,9 +19,9 @@
 + `GET /api/products/:id` - returns product
 
 ### `cart_items`
-+ `GET /api/cartItems` - returns items inside of the cart
-+ `POST /api/cartItems` - adds a item into the cart
-+ `DELETE /api/cartItem/:id ` - deletes a cart item
++ `GET /api/cart_items` - returns items inside of the cart
++ `POST /api/cart_items` - adds a item into the cart
++ `DELETE /api/cart_item/:id ` - deletes a cart item
 
 ### `reviews`
 + `GET /api/reviews` - returns list of reviews for a product
