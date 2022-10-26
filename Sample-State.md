@@ -23,13 +23,13 @@
         id: 1,
         name: "Mens Atkins Snowboard Jacket",
         price: 50,
-        description: "Insulated all mountain snowboarding jacket",
+        description: "Insulated all mountain snowboarding jacket"
       },
       2: {
         id: 2,
         name: "Womens Atkins Snowboard Pants",
         price: 80,
-        description: "Insulated all mountain snowboarding pants",
+        description: "Insulated all mountain snowboarding pants"
       },
     },
 
@@ -39,14 +39,14 @@
            userId: 1,
            productId: 2,
            price: 80,
-           quantity: 2,
+           quantity: 2
         },
         2: {
            id: 2, 
            userId: 1,
            productId: 16,
            price: 35,
-           quantity: 2,
+           quantity: 2
         }
     }
   },
@@ -56,14 +56,14 @@
            body: "Comfortable and got many compliments on the mountain",
            userId: 3,
            productId: 14,
-           rating: 5,
+           rating: 5
         },
         2: {
            id: 2, 
            body: "Size was a little bigger than expected",
            userId: 14,
            productId: 7,
-           rating: 4,
+           rating: 4
         }
     }
   },
@@ -71,7 +71,7 @@
         1: {
            id: 1, 
            userId: 1,
-           productId: 15,
+           productId: 15
         },
     }
   },
