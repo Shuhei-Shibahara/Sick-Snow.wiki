@@ -21,10 +21,10 @@
 | `id`          | bigint    | not null, primary key |
 | `name`        | string    | not null              |
 | `price`       |  decimal  | not null              |
-| `description` | text      | not nul               |
-| `features`    | boolean   | not null, indexed     |
-| `color`       | array     | not nul               |
-| `size`        | size      | not nul               |
+| `description` | text      | not null              |
+| `features`    | boolean   | indexed               |
+| `color`       | string    | not null              |
+| `size`        | string    | not null              |
 
 * has_many `carts`
 * has_many `reviews`
