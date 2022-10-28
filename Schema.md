@@ -22,7 +22,7 @@
 | `name`        | string    | not null              |
 | `price`       |  decimal  | not null              |
 | `description` | text      | not null              |
-| `features`    | boolean   | indexed               |
+| `featured`    | boolean   | indexed               |
 | `color`       | string    | not null              |
 | `size`        | string    | not null              |
 | `gender`      | string    | not null              |
