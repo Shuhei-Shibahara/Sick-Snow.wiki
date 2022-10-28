@@ -24,12 +24,18 @@
         name: "Mens Atkins Snowboard Jacket",
         price: 50,
         description: "Insulated all mountain snowboarding jacket"
+        color: "Pine Metal Blue 2X-Up Black 2X-Up Burgundy 2X-Up Faded Violet"
+        size: "XS S M L XL"
+        feature: true
       },
       2: {
         id: 2,
         name: "Womens Atkins Snowboard Pants",
         price: 80,
         description: "Insulated all mountain snowboarding pants"
+        color: "Pink Black 2X-Up Burgundy 2X-Up Faded Violet"
+        size: "XS S M L XL"
+        feature: true
       },
     },
 
