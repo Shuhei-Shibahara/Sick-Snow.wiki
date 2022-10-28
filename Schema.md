@@ -25,6 +25,7 @@
 | `features`    | boolean   | indexed               |
 | `color`       | string    | not null              |
 | `size`        | string    | not null              |
+| `gender`      | string    | not null              |
 
 * has_many `carts`
 * has_many `reviews`
